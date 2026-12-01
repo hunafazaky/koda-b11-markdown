@@ -2,6 +2,8 @@
 
 Berikut merupakan langkah-langkah dalam membuat *Fried Chicken* yang ***crispy*** dan **enakk**!!
 
+---
+
 ## Bahan-bahan
 ### Bahan utama
 - 1 ekor ayam ± 1.2 kg, potong 10
