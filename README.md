@@ -38,34 +38,35 @@ Berikut merupakan langkah-langkah dalam membuat *Fried Chicken* yang ***crispy**
 ## Langkah-langkah
 1. Siapkan bahan
 
-![bahan](https://img-global.cpcdn.com/steps/c2694d5ed49d1188/320x256cq80/ayam-kentucky-sang-saka-krispi-langkah-memasak-1-foto.webp)
+![bahan](t1.webp)
 
 2. Marinasi: campur semua bahan marinasi. Masukkan ayam, remas-remas 2 menit. Tutup, simpan kulkas minimal 2 jam, paling bagus semalaman.
 
-![marinasi](https://img-global.cpcdn.com/steps/f718b15357a316e8/320x256cq80/ayam-kentucky-sang-saka-krispi-langkah-memasak-3-foto.webp)
+![marinasi](t2.webp)
 
 3. Siapkan 2 wadah: wadah 1 = siapkan baluran kering aduk rata. Wadah 2 = siapkan baluran basah aduk rata.
 
-![siapkan](https://img-global.cpcdn.com/steps/2f70cbeb7a103e1f/320x256cq80/ayam-kentucky-sang-saka-krispi-langkah-memasak-4-foto.webp)
+![siapkan](t3.webp)
 
 4. Balur 3x: ayam dari marinasi → masuk baluran kering sambil diremas & dicubit → celup baluran basah 3 detik → masuk lagi baluran kering sambil diremas cubit. Lakukan sampai tepungnya keriting (teknik remas cubit: jangan diaduk. Cubit-cubit tepungnya ke ayam biar kriwilnya banyak)
 
-![adonan](https://img-global.cpcdn.com/steps/790ad7743e8a6f24/320x256cq80/ayam-kentucky-sang-saka-krispi-langkah-memasak-5-foto.webp)
+![adonan](t4.webp)
 
 5. Istirahatkan 10 menit di kulkas. Ini penting biar tepung nempel kuat.
 
-![adonan](https://img-global.cpcdn.com/steps/823d04d46ddc4920/320x256cq80/ayam-kentucky-sang-saka-krispi-langkah-memasak-6-foto.webp)
+![adonan](t5.webp)
 
 6. Panaskan minyak banyak di wajan dengan api besar.
 Tes: masukkan sejumput tepung. Kalau langsung naik & berbuih berarti sudah pas.
 Masukkan ayam 2-3 potong saja. Jangan terlalu banyak (tergantung ukuran wajan). Langsung kecilkan api ke sedang cenderung kecil. Goreng terendam sampai matang dan kecoklatan. Balik cukup 1x saja.
 
-![goreng](https://img-global.cpcdn.com/steps/0ba90125911269fc/320x256cq80/ayam-kentucky-sang-saka-krispi-langkah-memasak-7-foto.webp)
+![goreng](t6.webp)
 
 7. Patokan waktu goreng per sisi:
-| deskripsi | durasi |
-| Sisi pertama | 7-8 menit |
-| Balik 1x, goreng kedua sisi | 5-7 menit |
+| deskripsi                          | durasi      |
+| -----------------------------------|-------------|
+| Sisi pertama                       | 7-8 menit   |
+| Balik 1x, goreng kedua sisi        | 5-7 menit   |
 | Total (sampai kecoklatan keemasan) | 12-15 menit |
 
 `
@@ -74,8 +75,8 @@ Goreng 3-4 potong aja per batch. Kalau kebanyakan, suhu minyak turun dan ayam ja
 Setelah matang, tiriskan di atas tisu biar gak melempem.
 `
 
-![goreng](https://img-global.cpcdn.com/steps/4efb4dd7ce626a9b/320x256cq80/ayam-kentucky-sang-saka-krispi-langkah-memasak-8-foto.webp)
+![goreng](t7.webp)
 
 8. Tiriskan: angkat ke rak kawat, jangan ke tisu biar gak melempem.
 
-![siap](https://img-global.cpcdn.com/steps/7101870189014c3f/320x256cq80/ayam-kentucky-sang-saka-krispi-langkah-memasak-9-foto.webp)
+![siap](t8.webp)
