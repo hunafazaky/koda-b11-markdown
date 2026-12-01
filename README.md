@@ -1,4 +1,4 @@
-# Resep Membuat Fried Chicken
+# Resep Membuat **Fried Chicken**
 
 Berikut merupakan langkah-langkah dalam membuat *Fried Chicken* yang ***crispy*** dan **enakk**!!
 
@@ -63,9 +63,10 @@ Masukkan ayam 2-3 potong saja. Jangan terlalu banyak (tergantung ukuran wajan). 
 ![goreng](https://img-global.cpcdn.com/steps/0ba90125911269fc/320x256cq80/ayam-kentucky-sang-saka-krispi-langkah-memasak-7-foto.webp)
 
 7. Patokan waktu goreng per sisi:
-- Sisi pertama: 7-8 menit
-- Balik 1x aja, goreng sisi kedua: 5-7 menit
-- Total: 12-15 menit sampai kecoklatan keemasan
+| deskripsi | durasi |
+| Sisi pertama | 7-8 menit |
+| Balik 1x, goreng kedua sisi | 5-7 menit |
+| Total (sampai kecoklatan keemasan) | 12-15 menit |
 
 `
 Catatan penting:
