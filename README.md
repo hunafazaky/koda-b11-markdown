@@ -56,11 +56,9 @@ Berikut merupakan langkah-langkah dalam membuat *Fried Chicken* yang ***crispy**
 
 ![adonan](t5.webp)
 
-6. Panaskan minyak banyak di wajan dengan api besar.
-  
-> Tes: masukkan sejumput tepung. Kalau langsung naik & berbuih berarti sudah pas.
+6. Panaskan minyak banyak di wajan dengan api besar. Masukkan ayam 2-3 potong saja. Jangan terlalu banyak (tergantung ukuran wajan). Langsung kecilkan api ke sedang cenderung kecil. Goreng terendam sampai matang dan kecoklatan. Balik cukup 1x saja.
 
-Masukkan ayam 2-3 potong saja. Jangan terlalu banyak (tergantung ukuran wajan). Langsung kecilkan api ke sedang cenderung kecil. Goreng terendam sampai matang dan kecoklatan. Balik cukup 1x saja.
+> Tes: masukkan sejumput tepung. Kalau langsung naik & berbuih berarti sudah pas.
 
 ![goreng](t6.webp)
 
