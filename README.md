@@ -63,6 +63,7 @@ Masukkan ayam 2-3 potong saja. Jangan terlalu banyak (tergantung ukuran wajan). 
 ![goreng](t6.webp)
 
 7. Patokan waktu goreng per sisi:
+
 | deskripsi                          | durasi      |
 | -----------------------------------|-------------|
 | Sisi pertama                       | 7-8 menit   |
